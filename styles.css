@@ -659,6 +659,10 @@
   .center {
     text-align: center;
   } 
+  
+  .centered {
+    margin-inline: auto;
+  }
 
   .brand-color {
     color: var(--color-brand);
@@ -666,6 +670,18 @@
 
   .space {
     margin: var(--spacing);
+  }
+
+  .space-bottom {
+    margin-block-end: var(--spacing);
+  }
+
+  .flex {
+    display: flex;
+  }
+
+  .wide-button {
+    min-width: 28rem;
   }
 
   .reverse {
@@ -700,7 +716,7 @@
     outline: 2px solid var(--color-callout);
     outline-offset: 5px;
   }
-  header a:focus-visible, header a:hover, .callout a:focus-visible, .callout a:hover, footer a:hover, footer a:focus-visible {
+  header a:focus-visible, header a:hover, .callout a:focus-visible, .callout a:hover, footer a:hover, footer a:focus-visible, .hero-content a:focus-visible, .hero-content a:hover {
     outline: 2px solid var(--color-focus); 
     outline-offset: 5px;
   }
