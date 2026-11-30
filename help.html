@@ -243,22 +243,22 @@
         <fieldset>
           <legend>Contact Information</legend>
           <p class="help" id="contact-info-help">Please tell us who you are and how we can reach you. 
-            Items marked <span class="required" aria-label="required"> *</span> are required to be completed.
+            Items marked <span class="required" role="note" aria-label="required"> *</span> are required to be completed.
           </p>
           <div class="field">
-              <label for="name">Your Name<span class="required" aria-label="required"> *</span></label>
+              <label for="name">Your Name<span class="required" role="note" aria-label="required"> *</span></label>
               <input id="name" name="name" type="text" autocomplete="name" placeholder="Clay Potter" required>
           </div>
           <div class="field">
-              <label for="email">Email Address<span class="required" aria-label="required"> *</span></label>
+              <label for="email">Email Address<span class="required" role="note" aria-label="required"> *</span></label>
               <input id="email" name="email" type="email" autocomplete="email" placeholder="clay@example.com" required>
           </div>
           <div class="field">
-              <label for="phone">Phone Number<span class="required" aria-label="required"> *</span></label>
+              <label for="phone">Phone Number<span class="required" role="note" aria-label="required"> *</span></label>
               <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
           </div>
           <div class="field column">
-              <p class="help" id="contact-method-help">Preferred Contact Method<span class="required"> *</span></p>
+              <p class="help" id="contact-method-help">Preferred Contact Method<span class="required" role="note" aria-label="required"> *</span></p>
               <label class="choice"><input id="contact-phone" name="contact" type="radio" value="phone" required> Phone</label>
               <label class="choice"><input id="contact-email" name="contact" type="radio" value="email" required> Email</label>
           </div>
